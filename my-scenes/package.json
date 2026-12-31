@@ -1,0 +1,7 @@
+{
+  "name": "my-scenes",
+  "private": true,
+  "type": "module",
+  "scripts": { "build": "node build.mjs" },
+  "dependencies": { "three": "0.188.0" }
+}
