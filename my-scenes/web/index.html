@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ba cảnh vẽ bằng code</title>
+<meta name="description" content="Hoàng hôn, rừng tuyết và đảo nổi: ba cảnh được vẽ hoàn toàn bằng code.">
+<style>
+*{box-sizing:border-box;margin:0}
+html,body{height:100%}
+body{background:#141b3c;color:#fff;font:17px/1.5 "Segoe UI",system-ui,sans-serif;display:flex;flex-direction:column}
+h1{font-size:clamp(26px,3.4vw,40px);line-height:1.1;font-weight:650;padding:22px max(4vw,16px)}
+main{flex:1;display:flex;min-height:480px}
+a{flex:1;min-width:0;position:relative;overflow:hidden;color:inherit;text-decoration:none;display:flex;align-items:flex-end;transition:flex .5s ease}
+a:hover,a:focus-visible{flex:1.7}
+a:focus-visible{outline:3px solid #ffc46b;outline-offset:-3px}
+img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+a::after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(transparent,#0b1030e6)}
+span{position:relative;z-index:1;padding:24px max(2vw,16px)}
+b{display:block;font-size:clamp(22px,2.1vw,30px);line-height:1.15;margin-bottom:6px}
+@media(max-width:760px){main{flex-direction:column;min-height:0}a,a:hover{flex:1 0 240px}}
+@media(prefers-reduced-motion:reduce){a{transition:none}}
+</style>
+<h1>Ba cảnh vẽ bằng code</h1>
+<main>
+<a href="/hoang-hon/"><img src="/anh/1.jpg" alt="" style="object-position:62% 50%"><span><b>Hoàng hôn và đèn trời</b>Phim 8 giây, vẽ bằng Python</span></a>
+<a href="/rung-thong/"><img src="/anh/2.jpg" alt="" style="object-position:47% 50%"><span><b>Rừng thông tuyết rơi</b>Cảnh 3D, kéo để xoay</span></a>
+<a href="/dao-noi/"><img src="/anh/3.jpg" alt="" style="object-position:42% 50%"><span><b>Đảo nổi giữa trời</b>Cảnh 3D, kéo để xoay</span></a>
+</main>
+</html>
